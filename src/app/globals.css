@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+  --leaf: #1f4d3a;
+  --mist: #eef6f1;
+  --petal: #fdeef3;
+  --ink: #1e1b1c;
+}
+
+body {
+  margin: 0;
+  background: var(--mist);
+  color: var(--ink);
+  font-family: var(--font-work), system-ui, sans-serif;
+}
+
+.font-serif {
+  font-family: var(--font-lora), ui-serif, Georgia, serif;
+}
